@@ -1,0 +1,242 @@
+[
+  {
+    "path": ".gitignore",
+    "bytes": 133,
+    "sha256": "0087fcdb5fa0febcdfdac421e489d6de7d3347b7e4e839e6c71b9356765d7bd5"
+  },
+  {
+    "path": "docs/GIS分析使用说明.md",
+    "bytes": 6394,
+    "sha256": "fe955923050ceef20e234b8498f6b7b75adb38219e9c7bc046a1d2bd748af708"
+  },
+  {
+    "path": "docs/公开模型来源.md",
+    "bytes": 1540,
+    "sha256": "70b8858b9b0196a86ba0edea12c36222b3bd72b69cf1b191ca9a5603247c9d91"
+  },
+  {
+    "path": "docs/场景预测术语说明.md",
+    "bytes": 552,
+    "sha256": "69a8b472b6b4a7729b6a55f3aad0fd328500f61f076808c069462c3585e53783"
+  },
+  {
+    "path": "docs/城市内涝敏感区分级管控_使用说明.md",
+    "bytes": 5139,
+    "sha256": "b32ba29437695e1fda79b4b0ea147b7fda9d55d1fbf191c35cde45085237803a"
+  },
+  {
+    "path": "docs/软件完整使用手册.md",
+    "bytes": 15375,
+    "sha256": "83d6dff0767be614a90ff1200d63e86364c9b89b2116af2ed61d8b02cfe3e740"
+  },
+  {
+    "path": "launch_portable.py",
+    "bytes": 1182,
+    "sha256": "b15795fef8f5841f33cb5a3fad6d717651902d6d2584d17348fd5032cc90fc14"
+  },
+  {
+    "path": "README.md",
+    "bytes": 2614,
+    "sha256": "fdb7d7290ae0237d6ae664fa0b116190bce0452c551b6b31d9f846f77cba7a57"
+  },
+  {
+    "path": "requirements-lock.txt",
+    "bytes": 961,
+    "sha256": "8f81f522bebe566565d410cb97ba17315df066c06f4e9d1c2a9f61615ce8a289"
+  },
+  {
+    "path": "requirements.txt",
+    "bytes": 237,
+    "sha256": "fcbbc1725327ca215dd1ddcc866c5a2dda0e7176a3b04b57ff300ff209dbefb0"
+  },
+  {
+    "path": "rsapp/__init__.py",
+    "bytes": 420,
+    "sha256": "73b0d168d15a5d8514b05090afcd9150f4268b21fdfd3805365a978e6faef067"
+  },
+  {
+    "path": "rsapp/analysis.py",
+    "bytes": 3616,
+    "sha256": "c2a9263c40c3605f87e0ac13a5379189a243d2e2207596d785a6b2d996ef9e3d"
+  },
+  {
+    "path": "rsapp/app.py",
+    "bytes": 47674,
+    "sha256": "e342e5bdc527431b2305ed03dca1f1638978bd4bbdb78a30ab2bd75fd1437814"
+  },
+  {
+    "path": "rsapp/canvas.py",
+    "bytes": 4107,
+    "sha256": "fdf414eee7e3cf7b7b03674a1aeb0cd91724d45fab15f3f40dabfed495a311c2"
+  },
+  {
+    "path": "rsapp/charts.py",
+    "bytes": 5857,
+    "sha256": "d419408aeda08f6c7158054a579cf9424b2fac5c58b96ef4acc9dddf4336f25b"
+  },
+  {
+    "path": "rsapp/clip.py",
+    "bytes": 3070,
+    "sha256": "74c57581c56c9f57ff2d2fece08d4d2a1d1cb91d1881080815d5695ae7c0498f"
+  },
+  {
+    "path": "rsapp/clip_ui.py",
+    "bytes": 4478,
+    "sha256": "74f49cfed912b8853cc1b8abd0484ddf7994abe128baa49e16c7307fa1b140b9"
+  },
+  {
+    "path": "rsapp/core.py",
+    "bytes": 9661,
+    "sha256": "9008c6d79470d0284aa6dd0bc36e8ca8410145b0cc85704355d2fbbd6529cec8"
+  },
+  {
+    "path": "rsapp/gis.py",
+    "bytes": 19588,
+    "sha256": "2853cd6fed1bc82eb64e18e4e313efb0a7c6a6ba3a4457a7d8eca48d23637bfc"
+  },
+  {
+    "path": "rsapp/gis_ui.py",
+    "bytes": 9908,
+    "sha256": "ae99e48116f408999e703b3aa44689b7147ce208b6e92ae77e1427cd870f149a"
+  },
+  {
+    "path": "rsapp/journal_map.py",
+    "bytes": 3998,
+    "sha256": "cfaa1972eec134f64ae2753f65c0349b20368a0bd2e19cb2da09b9f8b25697e9"
+  },
+  {
+    "path": "rsapp/linear.py",
+    "bytes": 7692,
+    "sha256": "5bc9be2204d7f25feb874f47387eb66a511da992502b1fa6a3c59b421b8897d1"
+  },
+  {
+    "path": "rsapp/preprocess_ui.py",
+    "bytes": 9782,
+    "sha256": "bcc1164adad8a6567a7a1acc13e1503197591b5ce3f32761ce09f15f5f492d63"
+  },
+  {
+    "path": "rsapp/presentation.py",
+    "bytes": 566,
+    "sha256": "49c0fdb784c0b3509a445c12f6def3dda7254ff3d5acf3f8a4559c5753beb7b0"
+  },
+  {
+    "path": "rsapp/pretrained.py",
+    "bytes": 5072,
+    "sha256": "56cee792b51b747f19094aca5f662695908deedee1de3c48aaae8535cc861fd4"
+  },
+  {
+    "path": "rsapp/reporting.py",
+    "bytes": 5706,
+    "sha256": "0149f3adccfdb1f93460b2e6692736bf894c780aab18fd2e3d6691060e4a48fd"
+  },
+  {
+    "path": "rsapp/spectral.py",
+    "bytes": 2694,
+    "sha256": "c1b2cd6950e66a8a97f1127d3ed3b4ab182141cb5770c7397ac4704254916666"
+  },
+  {
+    "path": "rsapp/thematic.py",
+    "bytes": 5412,
+    "sha256": "af3081e07db35f6382dc0c7c2ee61559010748b593c013b4c3b34016e3dc34f3"
+  },
+  {
+    "path": "rsapp/train.py",
+    "bytes": 4470,
+    "sha256": "c8c5b1533c76e7f819e76507f54a33967be3f539104a6f76c7cc90d5df524e59"
+  },
+  {
+    "path": "rsapp/train_cached.py",
+    "bytes": 3980,
+    "sha256": "6e28609ca299b1cd00a76da1ba85a1290941c5a9f82dfdb01dc50ac97fb98d4d"
+  },
+  {
+    "path": "rsapp/train_segment.py",
+    "bytes": 3123,
+    "sha256": "2cb6322f48b5de1252f2ccab03ac949bae1061ed4583f70da0898dfed8be5a82"
+  },
+  {
+    "path": "rsapp/train_water.py",
+    "bytes": 5824,
+    "sha256": "4c1049c8a03a9ef2156e8e256b13fa45c591029cc32b5bb760f77aaf3a7edd6d"
+  },
+  {
+    "path": "rsapp/waterlogging.py",
+    "bytes": 27092,
+    "sha256": "97478f95d5aa0408d144ecac5617bc986b145e39c8af5940959df3ecb1de3579"
+  },
+  {
+    "path": "rsapp/waterlogging_ui.py",
+    "bytes": 12545,
+    "sha256": "6a07aede21f85608c9eafcc7a9b3aa1cd2d21f4c77eb7784ef7cfa8103560d8a"
+  },
+  {
+    "path": "test_data.zip",
+    "bytes": 11996693,
+    "sha256": "e2477bbcfe4ba15cade4e3454a6cca1601c911247b9b49b286a90e0f7f0b93d6"
+  },
+  {
+    "path": "tests/clip_admin.py",
+    "bytes": 1095,
+    "sha256": "c57060af776a9bbed50f9cc287c209203adc62978d314d1e8028327bcbeee431"
+  },
+  {
+    "path": "tests/connections.py",
+    "bytes": 1031,
+    "sha256": "3525fba61bea1e852e0f456b11a1d58f1f88a60ec27b4f9b8e16a10c3863fa37"
+  },
+  {
+    "path": "tests/gis_analysis.py",
+    "bytes": 2978,
+    "sha256": "e90d8943cb9448547b8ea3bf39011c008a0e1cf9fea05935c133eae775180c79"
+  },
+  {
+    "path": "tests/linear_roi.py",
+    "bytes": 2784,
+    "sha256": "c28e2f77184ff97a8d40a9343651470959b2f1a11553f52b0a1f06a6b72b78b3"
+  },
+  {
+    "path": "tests/preprocess_ui.py",
+    "bytes": 1922,
+    "sha256": "18b8983c131e0238d2648f392427f565b3a00e18fa0c4911800d4adba13b70c3"
+  },
+  {
+    "path": "tests/public_models.py",
+    "bytes": 1026,
+    "sha256": "7d713acb033941c415f6ca6b22aa435da605ac172fcde27c30125cf3bbf7f546"
+  },
+  {
+    "path": "tests/segment_seams.py",
+    "bytes": 1070,
+    "sha256": "a3c81ef99002f81d30a789fd3ef29f6c4dae90e7da22d3ae4806bc2069ebc845"
+  },
+  {
+    "path": "tests/smoke.py",
+    "bytes": 3424,
+    "sha256": "01bc77b4d38ef3abdfe97e3d498cc8d0fbc8db5af94238f5a9fcf503e672b39e"
+  },
+  {
+    "path": "tests/water_ui.py",
+    "bytes": 768,
+    "sha256": "4cff105bf468a994592006d583306b9f61667537e83ea11cf428b7827e100cc1"
+  },
+  {
+    "path": "tests/waterlogging.py",
+    "bytes": 3931,
+    "sha256": "ec69e01b3207dd1a9476bd3258453c2726bbb1358ab6d5797d21291c30961387"
+  },
+  {
+    "path": "tests/workflow_hotspots.py",
+    "bytes": 1238,
+    "sha256": "571284431547196eeb0a649fa41fce969d6ded2f2864e59b1d27c4178a18b112"
+  },
+  {
+    "path": "启动源码版.bat",
+    "bytes": 72,
+    "sha256": "db40f28a5d79cfdd5f36236368359ce0598f9c4b620e96a8f27dccd0d8849fcb"
+  },
+  {
+    "path": "启动程序.bat",
+    "bytes": 324,
+    "sha256": "4f5291876dc6f3bde82173d2c43e0bb2a49789ccd6665204347057aef855826e"
+  }
+]

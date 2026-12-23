@@ -1,0 +1,11 @@
+.venv/
+.runtime/
+__pycache__/
+*.pyc
+*.log
+runs/
+models/**/*.pt
+models/**/*.pth
+models/**/*.ts
+models/**/*.safetensors
+~$*
